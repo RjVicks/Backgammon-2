@@ -1,0 +1,1 @@
+/home/robbie/computer-science/projects/backgammon/code/src/view/gui/imgs/png/board.png,/home/robbie/computer-science/projects/backgammon/code/src/view/gui/imgs/png/yellow_counter.png,/home/robbie/computer-science/projects/backgammon/code/src/view/gui/imgs/png/purple_counter.png,/home/robbie/computer-science/projects/backgammon/code/src/view/gui/imgs/png/six.png

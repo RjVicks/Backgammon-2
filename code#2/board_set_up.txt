@@ -1,0 +1,8 @@
+Yellow,6,5
+Yellow,13,5
+Purple,12,5
+Purple,19,5
+Yellow,8,3
+Purple,17,3
+Yellow,24,2
+Purple, 1, 2
